@@ -6,11 +6,19 @@ order: 4
 
 Hi, I'm Zoltán, a software developer from Budapest. I've been building business software for more than twenty years, mostly in .NET.
 
-I've worked on a bit of everything: production support and MES-style systems, logistics and inventory, HR and finance tools, ERP integrations, web shops. My clients and colleagues have been in Hungary, Germany, Austria and Switzerland. Some projects had large teams. On others I was the whole team: analyst, architect, developer, tester and support.
+Most of my career has been about complete systems, not small corners of someone else's. Many of them I took from the first conversation with the business, through design and development, to years of running in production. Some projects had large teams. On others I was the whole team: analyst, architect, developer, tester and support. My clients and colleagues have been in Hungary, Germany, Austria and Switzerland.
 
 My degree is in economics and finance, not computer science, and that shaped how I work. I care less about the newest framework and more about whether a system really makes someone's work easier, and whether it still runs reliably ten years later. Some of mine do.
 
 What I enjoy most is the work around the code: turning a messy business process into a clear design, making the trade-offs, mentoring developers, and helping a team move in the same direction. Now that AI writes more and more of the code, I think this part matters more, not less. This blog is where I find out what that means in practice.
+
+## Things I've built
+
+- **Shop-floor systems** that replaced spreadsheets and email chains with live workflow tracking, on desktop, web and mobile.
+- **Inventory and logistics tools** that kept production running instead of waiting for stock counts.
+- **HR and finance applications** that turned fragile spreadsheets into data people could trust.
+- **ERP integrations, quoting systems and web shops** for business clients.
+- **Monitoring dashboards** that let people see and control remote equipment from a browser.
 
 ## What you'll find here
 
