@@ -31,4 +31,4 @@ English is not my first language, and writing here is also how I practise. I wri
 
 Everything here is about my own projects and general lessons. My employer's work stays out of this blog, and the opinions are my own.
 
-If you'd like to talk about software design, leading teams or building with AI, you can find me on [GitHub](https://github.com/zoltanpatkos).
+If you'd like to talk about software design, leading teams or building with AI, you can find me on [LinkedIn](https://www.linkedin.com/in/zoltan-patkos/) and [GitHub](https://github.com/zoltanpatkos).
