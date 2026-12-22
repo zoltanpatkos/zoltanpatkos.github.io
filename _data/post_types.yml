@@ -1,0 +1,27 @@
+# Look of each post category on the home page: icon + accent color.
+# Key = the category name in the post's front matter. Unknown categories use the default.
+# Accents (defined in assets/css): teal, purple, yellow, pink, green
+
+default:
+  icon: fas fa-pen-nib
+  accent: teal
+
+Meta:
+  icon: fas fa-compass
+  accent: green
+
+Building with AI:
+  icon: fas fa-robot
+  accent: teal
+
+Leading teams:
+  icon: fas fa-people-group
+  accent: purple
+
+Software laws:
+  icon: fas fa-scale-balanced
+  accent: yellow
+
+Retros:
+  icon: fas fa-flag-checkered
+  accent: pink
